@@ -1,0 +1,91 @@
+{
+  "seeds": 10,
+  "iterations": 30000,
+  "methods": {
+    "Greedy (nearest neighbour)": {
+      "km": 394.8,
+      "vans": 7,
+      "seconds": 0.0
+    },
+    "Simulated annealing": {
+      "km": {
+        "mean": 296.5,
+        "sd": 3.7,
+        "best": 289.3,
+        "worst": 302.6
+      },
+      "vans": 7,
+      "seconds_per_run": 0.27
+    },
+    "OR-Tools (guided local search)": {
+      "km": 289.3,
+      "vans": 7,
+      "seconds": 10.25
+    }
+  },
+  "robustness": {
+    "0% buffer": {
+      "planned_km": {
+        "mean": 296.5,
+        "sd": 3.7,
+        "best": 289.3,
+        "worst": 302.6
+      },
+      "actual_km": {
+        "mean": 330.7,
+        "sd": 9.6,
+        "best": 313.0,
+        "worst": 343.9
+      },
+      "runout_days_pct": {
+        "mean": 85.2,
+        "sd": 5.6,
+        "best": 80.1,
+        "worst": 93.5
+      },
+      "vans": 7
+    },
+    "10% buffer": {
+      "planned_km": {
+        "mean": 324.0,
+        "sd": 6.0,
+        "best": 317.2,
+        "worst": 337.8
+      },
+      "actual_km": {
+        "mean": 330.5,
+        "sd": 7.1,
+        "best": 323.1,
+        "worst": 345.1
+      },
+      "runout_days_pct": {
+        "mean": 30.1,
+        "sd": 10.5,
+        "best": 19.0,
+        "worst": 47.9
+      },
+      "vans": 8
+    },
+    "20% buffer": {
+      "planned_km": {
+        "mean": 341.2,
+        "sd": 3.4,
+        "best": 336.9,
+        "worst": 347.2
+      },
+      "actual_km": {
+        "mean": 341.9,
+        "sd": 3.6,
+        "best": 337.3,
+        "worst": 348.5
+      },
+      "runout_days_pct": {
+        "mean": 2.9,
+        "sd": 1.0,
+        "best": 1.7,
+        "worst": 4.8
+      },
+      "vans": 9
+    }
+  }
+}
